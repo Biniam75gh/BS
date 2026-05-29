@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BGE Service</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; background-color: #f4f4f4; padding: 10px; margin: 0; }
+        .hero-img { width: 100%; max-height: 250px; object-fit: contain; background-color: #f4f4f4; border-radius: 15px; margin-bottom: 15px; }
+        
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            padding: 0 10px;
+            margin-bottom: 20px;
+        }
+        .icon-box { background: white; padding: 15px 10px; border-radius: 15px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); text-decoration: none; color: black; cursor: pointer; }
+        .icon-box img { width: 40px; height: 40px; display: block; margin: 0 auto 5px; }
+        .label { font-size: 14px; font-weight: bold; }
+        
+        /* የሽያጭ አዶ ልዩ ስታይል */
+        .sell-box { background: #fff3cd; border: 2px dashed #ffc107; }
+        
+        .whatsapp-btn { display: inline-block; background: #25D366; color: white; padding: 12px 30px; border-radius: 30px; text-decoration: none; font-weight: bold; margin: 10px 0; }
+        .footer-note { background-color: #0570FF; color: white; padding: 15px; border-radius: 15px; font-weight: bold; margin-top: 10px; }
+        .footer-note a { color: white; text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <img src="technician.jpg" class="hero-img" alt="Technician">
+    
+    <div class="grid-container">
+        <a href="tv-service.html" class="icon-box">
+            <img src="tv-icon.png" alt="TV"><div class="label">TV</div>
+        </a>
+        <a href="fridge-service.html" class="icon-box">
+            <img src="fridge-icon.png" alt="Fridge"><div class="label">Fridge</div>
+        </a>
+        <a href="lawundery-service.html" class="icon-box">
+            <img src="laundry-icon.png" alt="Laundry">
+            <div class="label">Laundry</div>
+        </a>
+        <a href="solar.html" class="icon-box">
+            <img src="solar-icon.png" alt="Solar"><div class="label">Solar</div>
+        </a>
+        
+        <a href="javascript:void(0);" onclick="Tawk_API.toggle(); return false;" class="icon-box sell-box">
+            <img src="sell-icon.png" alt="Sell">
+            <div class="label">የሚሸጥ እቃ</div>
+        </a>
+    </div>
+
+    <a href="https://wa.me/251918427112" class="whatsapp-btn">CHAT ON WHATSAPP</a>
+
+    <div class="footer-note">
+        BGEን መርጠው ስለመጡ እናመሰግናለን!<br>
+        <a href="tel:+251918427112">+251918427112</a>
+    </div>
+
+    <script type="text/javascript">
+    var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+    (function(){
+    var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+    s1.async=true;
+    s1.src='https://embed.tawk.to/62798f1bb0d10b6f3e7160e7/1g2lde1gq';
+    s1.charset='UTF-8';
+    s1.setAttribute('crossorigin','*');
+    s0.parentNode.insertBefore(s1,s0);
+    })();
+    </script>
+    </body>
+</html>
